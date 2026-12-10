@@ -41,6 +41,13 @@ header {
     transition: background-color 0.3s ease, border-color 0.3s ease;
 }
 
+header img {
+    border-radius: 50%;
+    border: 3px solid var(--accent-color);
+    display: block;
+    margin: 0 auto 12px auto;
+}
+
 #theme-toggle {
     background-color: var(--card-surface);
     color: var(--primary-text);
@@ -57,6 +64,12 @@ header {
 
 #theme-toggle:hover {
     filter: brightness(0.9);
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid var(--accent-color);
+    outline-offset: 3px;
 }
 
 main {
@@ -95,17 +108,16 @@ h3 {
     color: var(--primary-text);
 }
 
-p {
+h4 {
+    font-size: 1rem;
+    margin: 16px 0 6px 0;
+    color: var(--primary-text);
+}
+
+p, li {
     color: var(--text-muted);
     margin: 8px 0;
     transition: color 0.3s ease;
-}
-
-img {
-    border-radius: 50%;
-    border: 3px solid var(--accent-color);
-    display: block;
-    margin: 0 auto 12px auto;
 }
 
 nav {
@@ -145,78 +157,19 @@ nav {
     transition: background-color 0.3s ease, border-color 0.3s ease;
 }
 
-#Contact address {
-    font-style: normal;
-    background-color: var(--card-surface);
+#Projects ul {
+    margin: 8px 0 16px 20px;
+    padding: 0;
+}
+
+figure {
+    margin: 16px 0;
     padding: 12px;
-    border-radius: 4px;
-    transition: background-color 0.3s ease;
-}
-
-a {
-    color: var(--accent-color);
-    text-decoration: underline;
-    transition: color 0.3s ease;
-}
-
-a:hover {
-    text-decoration: none;
-}
-
-.wayfinder a {
-    text-decoration: none;
-    font-weight: 600;
-}
-
-.wayfinder a:hover {
-    text-decoration: underline;
-}
-
-footer {
     background-color: var(--surface-bg);
-    padding: var(--standard-gap);
-    text-align: center;
-    border-top: 2px solid var(--border-color);
-    font-size: 0.9rem;
-    color: var(--text-muted);
-    transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
 }
 
-@media (min-width: 480px) {
-    .wayfinder ul {
-        flex-direction: row;
-        justify-content: center;
-        gap: 24px;
-    }
-}
-
-@media (min-width: 768px) {
-    header {
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        text-align: center;
-    }
-
-    #theme-toggle {
-        margin-top: 0;
-    }
-
-    img {
-        margin: 0;
-    }
-
-    #Projects {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-}
-
-@media (min-width: 1024px) {
-    main {
-        max-width: 1000px;
-    }
-
-    #Projects {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-    }
-}
+figure img {
+    max-width: 100%;
+    height: auto;

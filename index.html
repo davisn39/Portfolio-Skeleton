@@ -3,57 +3,87 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Nathaniel Davis, Michigan State University Information Science graduate and U.S. Army veteran specializing in IT security, data analytics, and UX design.">
     <link rel="stylesheet" href="style.css">
-    <title>Nathaniel Davis</title>
+    <title>Nathaniel Davis | Information Science &amp; IT Portfolio</title>
     <script src="https://unpkg.com/scrollreveal"></script>
+    <!-- AI Citation: Assisted by Google Gemini for HTML semantic validation review, ARIA landmark structure, and copy editing. -->
 </head>
 <body>
-    <main class="site">
-    <header>
-        <a href="index.html"><img src="images/Family_photoforgit.jpg" alt="Davis Family photo" width="200" height="200"></a>
-        <nav id="menu" class="wayfinder">
-            <ul>
-                <li><a href="#About">About</a></li>
-                <li><a href="#Projects">Projects</a></li>
-                <li><a href="#Contact">Contact</a></li>
-            </ul>
-        </nav>
-        <button id="theme-toggle" type="button">🌙 Dark Mode</button>
+    <div class="site">
+        <header>
+            <a href="index.html" aria-label="Nathaniel Davis Home">
+                <img src="images/Family_photoforgit.jpg" alt="Portrait of Nathaniel Davis and his family" width="200" height="200">
+            </a>
+            <nav id="menu" class="wayfinder" aria-label="Primary Navigation">
+                <ul>
+                    <li><a href="#About">About</a></li>
+                    <li><a href="#Projects">Projects</a></li>
+                    <li><a href="#Contact">Contact</a></li>
+                </ul>
+            </nav>
+            <button id="theme-toggle" type="button" aria-label="Toggle dark and light color theme">🌙 Dark Mode</button>
+        </header>
 
-    </header>
-    <main> 
-        <section id="Hero">
-            <h1>Nathaniel is an IS major at MSU. Graduating DEC 2026</h1>
-        </section>
-        <section id="About">
-            <h2>About</h2>
-            <p>I study information science. <a href="https://www.army.mil">In a past life I was a Blackhawk mechanic and crew chief in the Army. I also worked as a supply / logistics / admin non commishioned officer</a></p>
-        </section>
-        <section id="Projects">
-            <h2>Projects</h2>
-            <article>
-                <h3>Website Design</h3>
-                <p>Designed websites using HTML5 / CSS3 / Javascript</p>
-            </article>
-            <article>
-                <h3>GCSS-A</h3>
-                <p>Manange all equipment at unit level to include transfers, maintenance, fielding new gear, and testing.</p>
-            </article>
-            <article>
-                <h3>Ulsaa</h3>
-                <p>Docuement all maintenance on large internal database for safekeeping. Set up additional databases in many remote locations.</p>
-            </article>
-        </section>
-        <section id="Contact">
-            <h2>Contact</h2>
-            <address>
-                <p>davisn39@msu.edu</p>
-            </address>
-        </section>
-    </main>
-    <footer>
-        <p>Copywrite &copy; 2026 Nate Davis</p>
-    </footer>
+        <main>
+            <section id="Hero" aria-labelledby="hero-heading">
+                <h1 id="hero-heading">Nathaniel Davis — Information Science B.S., Michigan State University (Dec. 2026)</h1>
+            </section>
+
+            <section id="About" aria-labelledby="about-heading">
+                <h2 id="about-heading">About</h2>
+                <p>I am an Information Science graduate from Michigan State University with a focus on IT security, data analytics, and user-centered systems. Prior to my civilian tech career, I served 10 years in the <a href="https://www.army.mil">U.S. Army</a> as a UH-60 Blackhawk crew chief, mechanic, and logistics/administration non-commissioned officer.</p>
+            </section>
+
+            <section id="Projects" aria-labelledby="projects-heading">
+                <h2 id="projects-heading">Featured Project Case Studies</h2>
+
+                <article aria-labelledby="project-1-heading">
+                    <h3 id="project-1-heading">Case Study 1: Bottle Bot — Automated Baby Bottle Cleaning Prototype</h3>
+
+                    <h4>Problem Statement</h4>
+                    <p>New parents often struggle to keep up with the daily volume of baby bottles that must be washed and sanitized. Newborn babies typically feed every three hours, generating roughly eight dirty bottles per day, and disassembling and scrubbing the small internal valves and nipples is repetitive and time-consuming.</p>
+
+                    <h4>Process Documentation</h4>
+                    <ul>
+                        <li><strong>User Research:</strong> Conducted parent interviews combining open-ended questions with Likert-scale prompts to capture pain points quickly while respecting participants' time constraints.</li>
+                        <li><strong>Market Analysis:</strong> Evaluated existing baby bottle cleaning appliances and found no true robotic cleaners—only dedicated countertop dishwashers starting around $200 with specialized trays, which created redundancy because every interviewed family already owned a standard dishwasher.</li>
+                        <li><strong>Hardware Prototyping:</strong> Designed a low-fidelity prototype using servo motors for mechanical scrubbing, potentiometers for speed/cycle control, temperature sensors for water monitoring, and an LCD display for cycle status feedback.</li>
+                    </ul>
+
+
+                    <h4>Outcome</h4>
+                    <p>Delivered a functional low-fidelity robotic prototype demonstrating automated bottle-washing mechanics and cycle feedback, validating a compact alternative to $200+ countertop bottle dishwashers.</p>
+                </article>
+
+                <article aria-labelledby="project-2-heading">
+                    <h3 id="project-2-heading">Case Study 2: [Project Title]</h3>
+
+                    <h4>Problem Statement</h4>
+                    <p>Add problem statement here.</p>
+
+                    <h4>Process Documentation</h4>
+                    <ul>
+                        <li><strong>Step 1:</strong> Add research, design, or development steps here.</li>
+                    </ul>
+
+                    <h4>Outcome</h4>
+                    <p>Add project results and takeaways here.</p>
+                </article>
+            </section>
+
+            <section id="Contact" aria-labelledby="contact-heading">
+                <h2 id="contact-heading">Contact</h2>
+                <address>
+                    <p>Email: <a href="mailto:davisn39@msu.edu">davisn39@msu.edu</a></p>
+                </address>
+            </section>
+        </main>
+
+        <footer>
+            <p>Copyright &copy; 2026 Nathaniel Davis. All personal photography by Nathaniel Davis.</p>
+        </footer>
+    </div>
     <script src="utilities.js"></script>
 </body>
 </html>
